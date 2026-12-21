@@ -915,3 +915,17 @@ dialog.modal ul.tokens .token {
 #grimoire .town-info .edition .meta {
     transform: translateY(2vw) !important;
 }
+
+/* ===== BLANK PLAYER WHISPER TOKENS ===== */
+
+#grimoire #whispers li.video > .token:not(.has-role) {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
+
+/* ===== SPY GRIMOIRE TOKENS ===== */
+
+dialog.modal #modal-description .grimoire li > .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
