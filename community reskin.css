@@ -929,3 +929,20 @@ dialog.modal #modal-description .grimoire li > .token {
     background-image: none !important;
     background-color: #dce0e8 !important;
 }
+
+/* ===== PERSONAL TOKEN RAINBOW GLOW ===== */
+
+@keyframes rainbow-seat-glow {
+    0% {
+        box-shadow: 0 0 var(--seat-color);
+        border-color: var(--seat-color);
+    }
+    100% {
+        box-shadow: 0 0 20px 16px #0000;
+        border-color: var(--seat-color);
+    }
+}
+
+#grimoire #center ul.circle > li > .player.you:not([class*="alignment-"]) > .token {
+    animation: rainbow-seat-glow 5s ease-in-out infinite !important;
+}
