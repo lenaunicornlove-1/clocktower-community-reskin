@@ -946,3 +946,17 @@ dialog.modal #modal-description .grimoire li > .token {
 #grimoire #center ul.circle > li > .player.you:not([class*="alignment-"]) > .token {
     animation: rainbow-seat-glow 5s ease-in-out infinite !important;
 }
+
+/* ===== RAINBOW SPEAKING INDICATORS ===== */
+
+#grimoire #center ul.circle > li
+.player-avatar.chat-video::before {
+    outline-color: var(--seat-color, #ffd166) !important;
+}
+
+/* ===== STORYTELLER SPEAKING INDICATORS ===== */
+
+#grimoire ul.storytellers > li.storyteller
+.player-avatar.chat-video::before {
+    outline-color: #c4b5fd !important;
+}
